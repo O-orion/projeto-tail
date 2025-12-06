@@ -1,0 +1,19 @@
+
+
+<section class="flex flex-col m-6 gap-2">
+    
+    <h2 class="text-red-500 font-bold" >Produto Selecionado: {{ count }} </h2>
+
+    @if(show) {
+        <p>Promoção Relampago</p>
+    }
+
+    <section class="flex gap-5 flex-wrap">
+        @for(produto of produtos; track produto.name) {
+            <app-card [produto]="produto" ></app-card>
+        }
+    </section>
+
+    <button (click)="contar()" class="p-4 rounded-md bg-blue-200 text-white w-50" >Contador</button>
+
+</section>
